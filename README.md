@@ -1,3 +1,4 @@
+
 # Shopping Trends Data Analysis
 
 ## Project Overview
@@ -102,3 +103,6 @@ https://www.kaggle.com/datasets/saadaliyaseen/shopping-behaviour-dataset :conten
 
 ```bash
 pip install pandas numpy matplotlib seaborn
+
+# Shopping-Trends-Data-Analysis-using-Python
+
